@@ -11,7 +11,7 @@
   document.documentElement.lang = language
   window.addEventListener('DOMContentLoaded', () => {
     const area = document.querySelector('article[lang="'+language+'"]')
-    document.title = area.querySelector('h1').innerText + ' · FOLD'
+    document.title = area.querySelector('h1').textContent + ' · ' + area.querySelector('footer span').textContent
     const select = area.querySelector('select')
     select.value = language
     select.addEventListener('change', () => {
